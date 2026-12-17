@@ -1,0 +1,7 @@
+StudyTracker 使用以下第三方组件
+FlatLaf 3.6.2，Apache License 2.0，https://central.sonatype.com/artifact/com.formdev/flatlaf/3.6.2
+JCalendar 1.4，GNU LGPL 2.1，https://toedter.com/jcalendar/
+JFreeChart 1.5.4，GNU LGPL 2.1 或更新版本，https://github.com/jfree/jfreechart/tree/v1.5.4
+
+运行版的 licenses/ 目录提供许可文本和对应第三方源码。relink/ 提供独立应用 JAR 和可替换的依赖 JAR。
+完整运行包中的 第三方许可.md 提供对应来源和替换方法。
